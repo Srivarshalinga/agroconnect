@@ -1,0 +1,10 @@
+Crop: brinjal
+Training date: 2025-05-21
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2021-10-22 00:00:00 to 2025-03-30 00:00:00
+Number of training samples: 880
+Number of test samples: 220
+MAE: 579.95
+RMSE: 742.80
+R²: 0.3881

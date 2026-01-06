@@ -1,0 +1,10 @@
+Crop: green chilli
+Training date: 2025-04-16
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2021-10-22 00:00:00 to 2025-03-30 00:00:00
+Number of training samples: 946
+Number of test samples: 237
+MAE: 404.34
+RMSE: 580.31
+R²: 0.4903

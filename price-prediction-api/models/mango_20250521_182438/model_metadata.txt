@@ -1,0 +1,10 @@
+Crop: mango
+Training date: 2025-05-21
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2022-01-04 00:00:00 to 2025-12-03 00:00:00
+Number of training samples: 188
+Number of test samples: 48
+MAE: 1204.82
+RMSE: 1472.37
+R²: 0.0170

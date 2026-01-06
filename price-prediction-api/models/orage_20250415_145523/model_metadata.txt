@@ -1,0 +1,10 @@
+Crop: orage
+Training date: 2025-04-15
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2022-01-11 00:00:00 to 2025-12-03 00:00:00
+Number of training samples: 302
+Number of test samples: 76
+MAE: 966.72
+RMSE: 1159.74
+R²: -0.0232

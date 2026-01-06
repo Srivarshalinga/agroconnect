@@ -1,0 +1,10 @@
+Crop: bhindi
+Training date: 2025-04-17
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2021-10-28 00:00:00 to 2025-03-30 00:00:00
+Number of training samples: 936
+Number of test samples: 234
+MAE: 637.09
+RMSE: 828.22
+R²: 0.4007

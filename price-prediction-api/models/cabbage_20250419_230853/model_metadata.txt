@@ -1,0 +1,10 @@
+Crop: cabbage
+Training date: 2025-04-19
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2021-10-22 00:00:00 to 2025-03-30 00:00:00
+Number of training samples: 927
+Number of test samples: 232
+MAE: 269.55
+RMSE: 383.91
+R²: 0.4792

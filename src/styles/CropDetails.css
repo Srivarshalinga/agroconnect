@@ -1,0 +1,259 @@
+/* .crop-details-container {
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+  }
+  
+  .price-graph {
+    margin-top: 1rem;
+    background-color: #f1f5f9;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  
+  .price-graph ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .price-graph li {
+    padding: 0.5rem 0;
+  }
+   
+
+  */
+  
+
+  /* Add this to your CropDetails.css file */
+
+.prediction-loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  text-align: center;
+  color: #355F25;
+}
+
+.loading-pulse {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.pulse-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.pulse-bubble {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #355F25;
+}
+
+.pulse-bubble-1 {
+  animation: pulse 0.4s ease 0s infinite alternate;
+}
+.pulse-bubble-2 {
+  animation: pulse 0.4s ease 0.2s infinite alternate;
+}
+.pulse-bubble-3 {
+  animation: pulse 0.4s ease 0.4s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+}
+
+
+/* extra */
+/* Enhanced styling for CropDetails.css */
+.crop-detail-page .card {
+  border-radius: 10px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.crop-detail-page .card:hover {
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.crop-detail-image {
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card {
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  height: 100%;
+}
+
+.stat-card h6 {
+  color: #6c757d;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+
+.stat-card h4 {
+  font-weight: 600;
+  margin: 0;
+  color: #355F25;
+}
+
+.loading-pulse {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.pulse-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.pulse-bubble {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: #355F25;
+  margin: 0 5px;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.pulse-bubble-1 {
+  animation-delay: 0s;
+}
+
+.pulse-bubble-2 {
+  animation-delay: 0.3s;
+}
+
+.pulse-bubble-3 {
+  animation-delay: 0.6s;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+table th, table td {
+  padding: 0.75rem;
+  vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(53, 95, 37, 0.05);
+}
+
+
+
+
+.crop-detail-image {
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.crop-detail-image:hover {
+  transform: scale(1.03);
+}
+
+.stat-card {
+  background: linear-gradient(145deg, #f8f9fa, #ffffff);
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card h6 {
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.stat-card h3 {
+  color: #355F25;
+  font-weight: 700;
+}
+
+
+
+
+.current-price-card {
+  background: linear-gradient(145deg, #f0f7e1, #ebf5d8);
+  border-left: 4px solid #5b8c3e;
+}
+
+.highest-price-card {
+  background: linear-gradient(145deg, #e8f4ff, #d9edff);
+  border-left: 4px solid #347ab7;
+}
+
+.lowest-price-card {
+  background: linear-gradient(145deg, #fff0f0, #ffebeb);
+  border-left: 4px solid #d85757;
+}
+
+.current-price-card h3 {
+  color: #5b8c3e;
+}
+
+.highest-price-card h4 {
+  color: #347ab7;
+}
+
+.lowest-price-card h4 {
+  color: #d85757;
+}
+
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.back-button:hover {
+  background-color: #f0f7e1;
+  border-color: #5b8c3e;
+  color: #5b8c3e;
+  transform: translateX(-3px);
+}
+
+.back-button i {
+  font-size: 1.1rem;
+}

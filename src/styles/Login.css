@@ -1,0 +1,97 @@
+/* General Body and Container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  /* background: linear-gradient(135deg, #0f6a3e, #00ffae); */
+
+}
+
+.login-bg {
+  background-color: #bf2445;
+  background: linear-gradient(135deg, #0f6a3e, #00ffae);
+}
+
+.login-card {
+  border-radius: 10px;
+  box-shadow: 0px 10px 20px rgba(125, 43, 43, 0.1);
+  overflow: hidden;
+}
+
+.login-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px 0 0 10px;
+}
+
+.input-group-text {
+  background-color: #e0e0e0;
+  border-right: 0;
+  border-radius: 5px 0 0 5px;
+  border: 1px solid grey;
+
+}
+
+.form-control {
+  border-radius: 5px;
+  border-left: 0;
+  padding-left: 10px;
+}
+
+.login-btn {
+  /* background-color: #28a745;
+  border: none;
+  border-radius: 5px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center; */
+
+  background-color: #28a745;
+  border: none;
+  border-radius: 5px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  width: 60%; /* Adjust the width percentage */
+  margin: 20px auto; /* This centers the button horizontally and adds some space at the top and bottom */
+  display: block; /* Ensures that the button is treated as a block element for centering */
+}
+
+.login-btn:hover {
+  background-color: #218838;
+}
+
+.login-btn:focus {
+  box-shadow: none;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+}
+
+p {
+  font-size: 0.9rem;
+}
+
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .login-card {
+    border-radius: 8px;
+  }
+  .login-image {
+    display: none;
+  }
+}

@@ -1,0 +1,10 @@
+Crop: jowar
+Training date: 2025-04-15
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2024-04-18 00:00:00 to 2025-03-11 00:00:00
+Number of training samples: 28
+Number of test samples: 7
+MAE: 731.55
+RMSE: 861.10
+R²: -0.0372

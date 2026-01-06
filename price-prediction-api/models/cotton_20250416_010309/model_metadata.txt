@@ -1,0 +1,10 @@
+Crop: cotton
+Training date: 2025-04-16
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2021-01-05 00:00:00 to 2025-03-27 00:00:00
+Number of training samples: 539
+Number of test samples: 135
+MAE: 124.16
+RMSE: 188.07
+R²: -0.1536

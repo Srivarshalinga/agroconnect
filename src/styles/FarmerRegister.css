@@ -1,0 +1,114 @@
+/* Farmer Registration Page */
+.farmer-registration-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    margin-top:10px;
+  }
+  
+  /* Increased Width of Registration Card */
+  .registration-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 2.5rem;
+    width: 50vw;
+    /* max-width: 1000px; INCREASED WIDTH */
+  }
+  
+  /* Form Title */
+  .form-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #009245;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  
+  /* Form Labels */
+  .form-label {
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  /* Style Icons */
+  .form-label svg {
+    color: #009245;  /* Green Icons */
+    font-size: 1.3rem;
+  }
+  
+  /* Form Inputs */
+  .form-control {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;  /* Increased Padding */
+    font-size: 1.2rem;  /* Larger Font */
+    transition: 0.3s;
+  }
+  
+  .form-control:focus {
+    border-color: #009245;
+    box-shadow: 0 0 8px rgba(0, 146, 69, 0.4);
+  }
+  
+  /* File Upload */
+  input[type="file"] {
+    border: none;
+    padding: 10px;
+    background: #f7f7f7;
+    width: 100%;
+  }
+  
+  /* Registration Button */
+  .register-button {
+    background: #009245;
+    border: none;
+    font-size: 1.3rem; /* Slightly Bigger */
+    padding: 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: bold;
+    color: white;
+    width: 100%;
+  }
+  
+  .register-button:hover {
+    background: #007a36;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 992px) {
+    .registration-card {
+      max-width: 85%;
+      padding: 2rem;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .registration-card {
+      max-width: 95%;
+      padding: 1.5rem;
+    }
+    
+    .form-title {
+      font-size: 1.8rem;
+    }
+    
+    .form-control {
+      font-size: 1.1rem;
+      padding: 14px;
+    }
+  
+    .register-button {
+      font-size: 1.2rem;
+      padding: 14px;
+    }
+  }
+  

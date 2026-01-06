@@ -1,0 +1,75 @@
+
+.footer-container {
+    background-color: #111;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  .footer-left {
+    text-align: left;
+    /* margin:15px; */
+    flex: 1;
+  }
+  
+  .logo {
+    font-size: 32px;
+    font-weight: bold;
+    font-family: "Lato", sans-serif;
+  }
+  
+  .footer-title {
+    font-style: italic;
+  }
+  
+  .footer-right {
+    text-align: left;
+    /* margin:15px; */
+    flex: 1;
+  }
+  
+  .footer-newsletter {
+    text-align: left;
+    /* margin: 15px; */
+    flex: 1;
+  }
+  
+  .footer-newsletter input {
+    padding: 10px;
+    width: 200px;
+    margin-right: 10px;
+  }
+  
+  .footer-newsletter button {
+    padding: 8px 10px;
+    background:#429835;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top:10px;
+  }
+  
+  .social-icons i {
+    margin: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    
+  }
+  
+  .copyright {
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  

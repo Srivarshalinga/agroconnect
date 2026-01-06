@@ -1,0 +1,16 @@
+.buyer-profile {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.buyer-profile .card {
+  border-radius: 10px;
+}
+
+.buyer-profile p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.buyer-profile .btn-warning {
+  font-weight: 600;
+}

@@ -1,0 +1,10 @@
+Crop: green gram
+Training date: 2025-04-15
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2021-03-15 00:00:00 to 2025-03-27 00:00:00
+Number of training samples: 433
+Number of test samples: 109
+MAE: 646.23
+RMSE: 807.92
+R²: 0.0846

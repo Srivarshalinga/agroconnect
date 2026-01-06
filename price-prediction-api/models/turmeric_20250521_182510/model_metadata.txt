@@ -1,0 +1,10 @@
+Crop: turmeric
+Training date: 2025-05-21
+Sequence length: 12
+Forecast horizon: 3
+Data range: 2022-01-08 00:00:00 to 2025-12-02 00:00:00
+Number of training samples: 271
+Number of test samples: 68
+MAE: 1531.00
+RMSE: 2021.32
+R²: 0.1687
